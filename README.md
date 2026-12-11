@@ -123,8 +123,8 @@ Advanced Kubernetes Operators · OpenTelemetry · Flux CD · Crossplane · AWS S
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats-812d.vercel.app/api?username=balvantvishwakarma&show_icons=true&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=00d4aa&icon_color=00d4aa&text_color=c9d1d9&count_private=true&include_all_commits=true" alt="GitHub Stats" />
-<img height="165" src="https://github-readme-stats-812d.vercel.app/api/top-langs/?username=balvantvishwakarma&layout=compact&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=00d4aa&text_color=c9d1d9&langs_count=8" alt="Top Languages" />
+<img height="165" src="https://github-stats-extended.vercel.app/api?username=balvantvishwakarma&show_icons=true&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=00d4aa&icon_color=00d4aa&text_color=c9d1d9&count_private=true&include_all_commits=true" alt="GitHub Stats" />
+<img height="165" src="https://github-stats-extended.vercel.app/api/top-langs/?username=balvantvishwakarma&layout=compact&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=00d4aa&text_color=c9d1d9&langs_count=8" alt="Top Languages" />
 
 <br />
 
@@ -132,7 +132,7 @@ Advanced Kubernetes Operators · OpenTelemetry · Flux CD · Crossplane · AWS S
 
 <br />
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=balvantvishwakarma&theme=github-compact&hide_border=true&bg_color=0d1117&color=00d4aa&line=00d4aa&point=c9d1d9&area=true&area_color=00d4aa22" alt="Contribution Graph" />
+<img width="100%" src="https://raw.githubusercontent.com/balvantvishwakarma/balvantvishwakarma/main/github-metrics.svg" alt="GitHub Metrics" />
 
 </div>
 
