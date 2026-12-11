@@ -40,7 +40,7 @@ DevOps Engineer focused on cloud-native infrastructure, CI/CD automation, and pr
 | Organization | Role | Period | Focus |
 |---|---|---|---|
 | **Labhcore Industrial & Infrastructure Solution Pvt. Ltd.** | DevOps Engineer | Jun 2026 – Present | Kubernetes, CI/CD, multi-cloud infrastructure |
-| **Lytiva Electronics** | DevOps & Server Admin | Mar 2025 – Jun 2026 | Jenkins, Docker, Windows Server |
+| **Lytiva Electronics** | DevOps & Server Admin | Jan 2025 – Jun 2026 | Jenkins, Docker, Windows Server |
 
 **Highlights**
 - Cut deployment time significantly through Jenkins and GitHub Actions automation
