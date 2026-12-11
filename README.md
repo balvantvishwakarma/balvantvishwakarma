@@ -6,7 +6,7 @@
 
 <br />
 
-**DevOps Engineer** @ BaseSolve Informatics · Ahmedabad, India
+**DevOps Engineer** @ Labhcore Industrial & Infrastructure Solution Pvt. Ltd. · Ahmedabad, India · Jun 2026 – Present
 
 Building reliable cloud infrastructure, CI/CD pipelines, and automation across AWS & Azure.
 
@@ -40,7 +40,7 @@ DevOps Engineer focused on cloud-native infrastructure, CI/CD automation, and pr
 
 | | |
 |---|---|
-| **Role** | DevOps Engineer — BaseSolve Informatics Pvt. Ltd. |
+| **Role** | DevOps Engineer — Labhcore Industrial & Infrastructure Solution Pvt. Ltd. |
 | **Location** | Ahmedabad, Gujarat, India |
 | **Education** | M.Sc. IMS & Cloud Engineering — Gujarat University (2025) |
 | **Focus** | Kubernetes · Terraform · AWS · Azure · CI/CD |
@@ -51,9 +51,8 @@ DevOps Engineer focused on cloud-native infrastructure, CI/CD automation, and pr
 
 | Organization | Role | Period | Focus |
 |---|---|---|---|
-| **BaseSolve Informatics** | DevOps Engineer | Present | Kubernetes, CI/CD, multi-cloud infrastructure |
+| **Labhcore Industrial & Infrastructure Solution Pvt. Ltd.** | DevOps Engineer | Jun 2026 – Present | Kubernetes, CI/CD, multi-cloud infrastructure |
 | **Lytiva Electronics** | DevOps & Server Admin | Mar 2025 – Jun 2026 | Jenkins, Docker, Windows Server |
-| **LABHCORE** *(Freelance)* | Cloud Consultant | Mar 2026 – Present | AWS ECS, cost optimization |
 
 **Highlights**
 - Cut deployment time significantly through Jenkins and GitHub Actions automation
