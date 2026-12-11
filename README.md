@@ -1,34 +1,25 @@
 <div align="center">
 
-<a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&duration=2800&pause=1200&color=00D4AA&center=true&vCenter=true&width=800&height=50&lines=Hi%2C+I'm+Balvant+Vishwakarma;DevOps+Engineer+%7C+Cloud+%7C+Automation;Kubernetes+%C2%B7+Terraform+%C2%B7+AWS+%C2%B7+Azure" alt="Typing SVG" />
-</a>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&duration=3000&pause=1000&color=00D4AA&center=true&vCenter=true&width=700&height=50&lines=Kubernetes+%C2%B7+Terraform+%C2%B7+AWS;DevOps+Engineer+%7C+Cloud+%7C+Automation;Hi%2C+I+am+Balvant+Vishwakarma" alt="Typing SVG" />
 
-<br />
+### Hi, I am Balvant Vishwakarma
+
+![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white)
+![Terraform](https://img.shields.io/badge/Terraform-7B42BC?style=for-the-badge&logo=terraform&logoColor=white)
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white)
+![Azure](https://img.shields.io/badge/Azure-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white)
 
 **DevOps Engineer** @ Labhcore Industrial & Infrastructure Solution Pvt. Ltd. · Ahmedabad, India · Jun 2026 – Present
 
 Building reliable cloud infrastructure, CI/CD pipelines, and automation across AWS & Azure.
 
-<br />
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/balvant-vishwakarma-5a2447323)
+[![Portfolio](https://img.shields.io/badge/Portfolio-00D4AA?style=for-the-badge&logo=vercel&logoColor=white)](https://balwantvishwakarma.me)
+[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:balwantvishwakarma302@gmail.com)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/balvantvishwakarma)
 
-<a href="https://linkedin.com/in/balvant-vishwakarma-5a2447323">
-  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-</a>
-<a href="https://balwantvishwakarma.me">
-  <img src="https://img.shields.io/badge/Portfolio-00D4AA?style=for-the-badge&logo=About.me&logoColor=white" alt="Portfolio" />
-</a>
-<a href="mailto:balwantvishwakarma302@gmail.com">
-  <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-</a>
-<a href="https://github.com/balvantvishwakarma">
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-</a>
-
-<br /><br />
-
-<img src="https://komarev.com/ghpvc/?username=balvantvishwakarma&label=Profile%20Views&color=00D4AA&style=flat-square" alt="Profile Views" />
-<img src="https://img.shields.io/github/followers/balvantvishwakarma?label=Followers&style=flat-square&color=0D7377" alt="Followers" />
+![Followers](https://img.shields.io/github/followers/balvantvishwakarma?label=Followers&style=flat-square&color=0D7377)
+![Stars](https://img.shields.io/github/stars/balvantvishwakarma?affiliation=owner&style=flat-square&color=00D4AA)
 
 </div>
 
